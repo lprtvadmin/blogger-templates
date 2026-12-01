@@ -1,0 +1,8 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-340280" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/k7zP2EvknbKaYxnUQiBCVTWe">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Gv8jh6SEot6qqzqM0U53tc4m">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/2O4kZMoa7MBIkzctvc4PKC7Q">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/aPgJghBte8aiLovgsFaJW7hQ">Bölüm 7</a></li>
+  </ul>
+</div>

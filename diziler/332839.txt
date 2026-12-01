@@ -1,0 +1,8 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-332839" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/i6IRGj0CdJTywlJzwcNSFjHW">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/qIvJr9G5h2x_f0o9EZy1U7qu">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/EDh1fWLNnNHxUNJcwVblucSq">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/lxQ4D720N8znCwu2zW5jGCA_">Bölüm 4</a></li>
+  </ul>
+</div>
