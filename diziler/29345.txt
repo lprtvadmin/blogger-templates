@@ -1,0 +1,7 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-29345" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/JbKK89H4xtZddTWv01OpfHwL">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/BZVWLosjHvnYWD_8UlRm4SuQ">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/cj56mqzmEXDytxTOPdDcqCew">Bölüm 3</a></li>
+  </ul>
+</div>

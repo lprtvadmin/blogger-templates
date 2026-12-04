@@ -1,0 +1,12 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-171802" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/1HEfP51s1JPHS5wwljRBf3TH">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/q5ygt9xMzlZkQ05o5cLYJXAY">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/s6gsnn09F2WCSophOjHYhPDS">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/agCNhcizmFB6LNMd3V2OB0W_">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/qZccm809RIc1QzD_q6USnAek">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/D65cZKDj6DG_3OdDkZI6d9h7">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Mno8KT9iGB7lRzwqySMPdXrP">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Cj_YHbsGW4hZAAW2YksG9QM5">Bölüm 8</a></li>
+  </ul>
+</div>

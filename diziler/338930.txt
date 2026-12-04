@@ -1,0 +1,11 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-338930" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/owEwS7hWjCCRfKQrRFBCcs0g">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/EQ6HyNFyV5K2RLsqwCKeYqjw">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ZpXZdpHxGnfdCHAifREGm3MY">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/g_eL49_IWedhGhXOMnF4YxNY">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/5I01ILVC8pSdM3jiYiFQhZ1W">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/z7cPTNLWI8mSQViVuYEPpeJA">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/VS1Msium4gQBO2BGL5uMg39y">Bölüm 7</a></li>
+  </ul>
+</div>
