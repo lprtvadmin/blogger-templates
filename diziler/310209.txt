@@ -1,0 +1,6 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-310209" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/YlitVtKBI7uScn6NoGcTk1YZ">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/8F8NLqdOY5i0jdICS8mU627L">Bölüm 2</a></li>
+  </ul>
+</div>

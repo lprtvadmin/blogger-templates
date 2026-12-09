@@ -1,0 +1,9 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-335535" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/wHh2nZXP86HiBVm7ksOze11A">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Xk3NI_Iciq9TkugzIQKcXW_R">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/S1W8I2fgrxrkAuv7Tx_0U1VW">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/7iH9Fa7vGsYP4DY81fmwT50_">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/QCmTNMxiSdBy305Y8uno0R2q">Bölüm 6</a></li>
+  </ul>
+</div>
