@@ -1,0 +1,10 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-288672" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/PS1xusjIOJtNlNbiRCoNLRQB">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/O631jeIUI71xJvWXfO1GAuQL">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/S7zmBpaujspDGkn7g5JgRjO4">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/obOZO_LbJ6LpZJauWVRZGs1d">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/o0uY4AcHrmkWBJWgLGN2HRob">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/n7u5b7hvfBw3WfR7AqZvQDlW">Bölüm 6</a></li>
+  </ul>
+</div>

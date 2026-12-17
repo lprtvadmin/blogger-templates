@@ -1,0 +1,12 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-340516" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/lLEWM8FFXcPjjgZWdR7zULa3">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/CLktwty_r169ix_lqFEclZht">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ZjnXDPOiW5iK7k61GedDjSUP">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/UW8CdNnUgBmlNou76w8f3HvV">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/JG1tChVH9ENBYOaWbQyrpogH">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/R4iGVTNVLn3QFjQelGEM92T4">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/rEdZp_OQRMkWOW2d3GeEubT_">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/VAMXZfjgmyRVnIYYOq4Z05nO">Bölüm 8</a></li>
+  </ul>
+</div>

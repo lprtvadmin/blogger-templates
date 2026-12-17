@@ -1,0 +1,12 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-336108" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/d0HDZZgkXVy2LLTBp5bkD0wn">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ooKCn28wMt4jFiF0toTHg48a">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/DZ7OnFEzPnSfHirUh3TmDrOV">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/MNd8UKWCmrcX0IAZ1kmpYXp1">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/h0nMcrvzmsRp9JVABlDDvwqf">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/buNfVblISeSKm6Y4OkD4PHpF">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/HK8w3euT4T6sz5kCguhxqRL7">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/U4qjfwVFlimhUfmkHfhpYSqL">Bölüm 8</a></li>
+  </ul>
+</div>

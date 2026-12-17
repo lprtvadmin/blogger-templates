@@ -1,0 +1,6 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-258862" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/BLHm6oZmfCWK7lm1xXQ82eyz">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/xVbw1SeiUOWV663iy86fYEAQ">Bölüm 2</a></li>
+  </ul>
+</div>
