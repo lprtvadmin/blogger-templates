@@ -1,5 +1,6 @@
 <div id="episodes-data" style="display:none;">
   <ul data-server-name="1.Sezon-337372" data-server-logo="">
     <li><a href="https://japierdolevid.com/v/SYZ2nUUDuhB">Bölüm 1</a></li>
+    <li><a href="https://japierdolevid.com/v/8P2RYraLMme">Bölüm 2</a></li>
   </ul>
 </div>
