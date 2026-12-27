@@ -39,5 +39,9 @@
     <li><a href="https://dcdlc9f2bddfff97.xyz/player/Sn4NKGU_rTZXqNCp1VP9YnNj">Bölüm 2</a></li>
     <li><a href="https://dcdlc9f2bddfff97.xyz/player/n4VV3zbsJ45cHSOR4tcK9NDZ">Bölüm 3</a></li>
     <li><a href="https://dcdlc9f2bddfff97.xyz/player/xx1lPOgml5FOhwQMl1wilFUF">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ku9f_G3QQrPMLW245gGgUNd2">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/jVmuY_6qsQLiEw9evQEuER4t">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/CCnyBvv3a2D6sKweEiuDix1a">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Myp2WHzim0wl4F3sWGGFqsoe">Bölüm 8</a></li>
   </ul>
 </div>
