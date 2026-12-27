@@ -1,0 +1,12 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-320759" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/V6mZ2CI3zFvR7fxHPWKy0Ieo">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Tu94bZR2I4z327w78mcPqDP5">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/liEYaT86OmNWRzt8BgvZPAPy">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ivaOnGbd_apd5mZDb56DtxVN">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/HhMfaHL4iEhgXNqva9FUelB1">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/rOc32PYbCCwtLnys_VQnJJKg">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/R8SJVMrCi1iL5W70h30dHyRF">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/_DOI8fSUUeDThADbNeX_pQIb">Bölüm 8</a></li>
+  </ul>
+</div>
