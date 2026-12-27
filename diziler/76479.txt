@@ -1,32 +1,42 @@
 <div id="episodes-data" style="display:none;">
   <ul data-server-name="1.Sezon-76479" data-server-logo="">
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/vDLBITEtjSRYLA7vPy27fC45">Bölüm 1</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/VgCZVqy93UuITXQtoL2tosZB">Bölüm 2</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/QRaZne9V3LJjjbIniBxDmT2Y">Bölüm 3</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/2ewRSlvk5OQNhs2bJZAc09Ws">Bölüm 4</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/91EVU39SYhnV_7CbUEXiUI03">Bölüm 5</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/JB3pO0q7GUVX5UOquAGP1l7L">Bölüm 6</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/kXXj_JE6VHVMyjWIWidvzgAA">Bölüm 7</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/QjTX2tQft8BNjgmkIscKR1g7">Bölüm 8</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/TvK4_qLYi3ajnzRhpHtWIsm3">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/E1yN_9vcbONJVTLxP6aE60Gy">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/vkCj9QQYA9g0UQhxQ4EcxWbz">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/gQEYW5evr_xsQP2wnlUxayK8">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/nOvK3frC6OXnR1fEp5llW14L">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/gXwdQXYyZC5RtIvVcLdsIrTo">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/JqxZpt7jKMzS8ps7or7hs_bP">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/VFC1LKvUENihw0dhmrfuV5vq">Bölüm 8</a></li>
   </ul>
   <ul data-server-name="3.Sezon-76479" data-server-logo="">
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/RbkcZgynU8Sp8LCRFQyhbO3k">Bölüm 1</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Weryg0wtM0z5RI2U9IBUPLUL">Bölüm 2</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/OXS_Zjpu32hz_VIjbQa9ltld">Bölüm 3</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/aZDl4KeW9TxTvax0u_3Pb6x8">Bölüm 4</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/SJsg77VdbpoZaHatCLqUSHMJ">Bölüm 5</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/glPjvAW_njoqln1M5KMfFlsV">Bölüm 6</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Arp50WE0PtKXhJZYCHxpc9ZI">Bölüm 7</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ClEC1zyl81MmY6VIDhcaUcYr">Bölüm 8</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/_uPCjCccKWPKA00B0pPjiniT">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/lqE7j0_pmPmP_NRoNePB2OCi">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/EvkMBbYaylJK64DqpCRcPOiy">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/mUjbd7_TLGwx6qHDJedyHRuT">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/dNRGZODHVM2RKkMIUl8US0tz">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/dApUfy5pE9UgKKwGvRHdgs0i">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/jLmgMr7juyqRfcEtudqA0By6">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/3IHTiEyfyWZVqgBLPOJ5mqzH">Bölüm 8</a></li>
   </ul>
   <ul data-server-name="4.Sezon-76479" data-server-logo="">
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/x_ZIowBXGNnUJ8Pq29i9v0t8">Bölüm 1</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Ex5zVttShqCDV7YkH2vN_wvo">Bölüm 2</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/T3Qf2ngnJAzwOD8aF8vrdNU6">Bölüm 3</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Ag2lG1JFueUr8nxWDEnQV_C3">Bölüm 4</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/WXtdPnoDTWCfv3n4EiusJXHM">Bölüm 5</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/f50PeK2uQcrCTit9A9qdtRVe">Bölüm 6</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/7Tt0rGpc_RqVcSK4F_66rOOC">Bölüm 7</a></li>
-    <li><a href="https://dcdlc9f2bddfff97.xyz/player/_oKjGSYyfpnvMj9YIHoYLq3e">Bölüm 8</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/5_ud43yf3iVtqDn4hpHUkyrg">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/JOzCLHLSjKU0W9IQfZdv7Gbh">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/6NoiS0Ms3aCsBMAI3jLNVpup">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ZxcK6fNO05MxkBHU5NbkmjVT">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/meWGuk0oL0Yd0Gk4xjXtwRSq">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/OvMIpQ2pDAqUEhxOOjkLKN9C">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/lxjsZC2FAukf7sJ38B_4F1Q3">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/UroldSnxO2Yl0Ffd79sG5bFP">Bölüm 8</a></li>
+  </ul>
+  <ul data-server-name="5.Sezon-76479" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/_nsykHJfeckDVY2xrJkVKt3f">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/MBYPIHiMlhB6Ln19TldzuBU2">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/NzstU30GR2YwKNu2Rm0oKNiC">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/v27upSaNqqk6_Dk7Qd474C7s">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/A_wjNwYsHxSYAPanVRCM44Dd">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Z3ikZHXWNFa35yxCNU6NP91t">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/vhEjbw8YucTCe_sVxVW6TddH">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/jHz8Ltea2aHIBGXDoBIFjvHy">Bölüm 8</a></li>
   </ul>
 </div>
