@@ -2,5 +2,9 @@
   <ul data-server-name="1.Sezon-258862" data-server-logo="">
     <li><a href="https://dcdlc9f2bddfff97.xyz/player/BLHm6oZmfCWK7lm1xXQ82eyz">Bölüm 1</a></li>
     <li><a href="https://dcdlc9f2bddfff97.xyz/player/xVbw1SeiUOWV663iy86fYEAQ">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/vtwZHhC9pSw_jdx_So0Q6L9Y">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/bspyef7e5S4zvw539dOQZYMb">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/EAwB0U7SP6TTkWDMD1AlsJcT">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/XEyahmfWsE1EvCVYrL_KX9LS">Bölüm 6</a></li>
   </ul>
 </div>
