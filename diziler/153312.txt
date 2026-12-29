@@ -43,5 +43,6 @@
     <li><a href="https://dcdlc9f2bddfff97.xyz/player/jVmuY_6qsQLiEw9evQEuER4t">Bölüm 6</a></li>
     <li><a href="https://dcdlc9f2bddfff97.xyz/player/CCnyBvv3a2D6sKweEiuDix1a">Bölüm 7</a></li>
     <li><a href="https://dcdlc9f2bddfff97.xyz/player/Myp2WHzim0wl4F3sWGGFqsoe">Bölüm 8</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/tiV56QMwtfmoLW79gyQqv60P">Bölüm 10</a></li>
   </ul>
 </div>
