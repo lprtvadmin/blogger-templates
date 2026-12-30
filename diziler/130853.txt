@@ -1,0 +1,19 @@
+<div id="episodes-data" style="display:none;">
+  <ul data-server-name="1.Sezon-130853" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/av1iSDkHMabB38VhvP5VafjT">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ouTDFi46C7xlP8S9yapjl1HX">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/Vr9PXvlJaDLlFbKqXTxhPVXm">Bölüm 3</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/xqU5x7QtmXBbTkJUtzamGlY_">Bölüm 4</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/jFZofDj8NLAb7AgD374nZXG9">Bölüm 5</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ifjfEnobU_FpOwSOpPhprNV6">Bölüm 6</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/LBc2JaifCBekqXrtFDkYXPAI">Bölüm 7</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/U0qvizWYkN93t7lbelUie4D6">Bölüm 8</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/v8t8ZlhhEUxrLpgLqRg6XAnU">Bölüm 9</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/GqU9dvCQt2G0Pk16RkwVgMPk">Bölüm 10</a></li>
+  </ul>
+  <ul data-server-name="2.Sezon-130853" data-server-logo="">
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/GZnmXDClyQ7IMTBJ_ZhgzbJS">Bölüm 1</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/nJPF9PKoM9rcvKfd_Yx24oky">Bölüm 2</a></li>
+    <li><a href="https://dcdlc9f2bddfff97.xyz/player/ZyFSQ4fUv5ZmjFMhk7PZFw9F">Bölüm 3</a></li>
+  </ul>
+</div>
