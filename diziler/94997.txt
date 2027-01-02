@@ -20,5 +20,17 @@
     <li><a href="https://japierdolevid.com/v/9YmiQRQQB-s">Bölüm 6</a></li>
     <li><a href="https://japierdolevid.com/v/R3baVHA2RT9">Bölüm 7</a></li>
     <li><a href="https://japierdolevid.com/v/vee2QlBCvFJ">Bölüm 8</a></li>
+    </ul>
+  <ul data-server-name="3.Sezon-94997" data-server-logo="">
+    <li><a href="https://player.vidgold.net/embed/tv/94997/3/1">Bölüm 1</a></li>
+    <li><a href="https://player.vidgold.net/embed/tv/94997/3/2">Bölüm 2</a></li>
+    <li><a href="https://player.vidgold.net/embed/tv/94997/3/3">Bölüm 3</a></li>
+    <li><a href="https://player.vidgold.net/embed/tv/94997/3/4">Bölüm 4</a></li>
+    <li><a href="https://player.vidgold.net/embed/tv/94997/3/5">Bölüm 5</a></li>
+    <li><a href="https://player.vidgold.net/embed/tv/94997/3/6">Bölüm 6</a></li>
+    <li><a href="https://player.vidgold.net/embed/tv/94997/3/7">Bölüm 7</a></li>
+    <li><a href="https://player.vidgold.net/embed/tv/94997/3/8">Bölüm 8</a></li>
+
+
   </ul>
 </div>
